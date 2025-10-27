@@ -1,0 +1,209 @@
+2025-10-27 08:08:34.550 [info] [main] Log level: Info
+2025-10-27 08:08:34.550 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2025-10-27 08:08:37.997 [info] [main] Using git "2.51.0.windows.2" from "C:\Program Files\Git\cmd\git.exe"
+2025-10-27 08:08:37.997 [info] [Model][doInitialScan] Initial repository scan started
+2025-10-27 08:08:38.349 [info] > git rev-parse --show-toplevel [255ms]
+2025-10-27 08:08:38.640 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [276ms]
+2025-10-27 08:08:38.670 [info] [Model][openRepository] Opened repository (path): c:\Users\LENOVO\Desktop\Gweth Nyasaye Church\Church Website Project
+2025-10-27 08:08:38.670 [info] [Model][openRepository] Opened repository (real path): c:\Users\LENOVO\Desktop\Gweth Nyasaye Church\Church Website Project
+2025-10-27 08:08:38.677 [info] [Model][openRepository] Opened repository (kind): repository
+2025-10-27 08:08:38.796 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:08:39.293 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [498ms]
+2025-10-27 08:08:39.293 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:08:39.294 [info] > git rev-parse --show-toplevel [572ms]
+2025-10-27 08:08:39.318 [info] > git config --get commit.template [608ms]
+2025-10-27 08:08:39.473 [info] > git check-ignore -v -z --stdin [224ms]
+2025-10-27 08:08:39.490 [info] > git rev-parse --show-toplevel [183ms]
+2025-10-27 08:08:39.496 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-10-27 08:08:39.534 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [181ms]
+2025-10-27 08:08:39.543 [info] > git status -z -uall [210ms]
+2025-10-27 08:08:39.619 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:08:39.788 [info] > git ls-files --stage -- gitignore [257ms]
+2025-10-27 08:08:39.807 [info] > git show --textconv :gitignore [293ms]
+2025-10-27 08:08:39.854 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [280ms]
+2025-10-27 08:08:39.855 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:08:39.856 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-10-27 08:08:39.898 [info] > git config --get commit.template [291ms]
+2025-10-27 08:08:39.929 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [311ms]
+2025-10-27 08:08:39.929 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:08:39.998 [info] > git hash-object -t tree /dev/null [192ms]
+2025-10-27 08:08:39.999 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/gitignore.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5Cgitignore%22%2C%22ref%22%3A%22%22%7D
+2025-10-27 08:08:40.012 [info] > git hash-object -t tree /dev/null [175ms]
+2025-10-27 08:08:40.012 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/gitignore.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5Cgitignore%22%2C%22ref%22%3A%22%22%7D
+2025-10-27 08:08:40.114 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [160ms]
+2025-10-27 08:08:40.118 [info] > git status -z -uall [175ms]
+2025-10-27 08:08:43.685 [info] > git show --textconv HEAD:Index.html [368ms]
+2025-10-27 08:08:43.686 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:08:43.686 [info] > git show --textconv :Index.html [385ms]
+2025-10-27 08:08:43.775 [info] > git ls-tree -l HEAD -- Index.html [392ms]
+2025-10-27 08:08:43.775 [info] fatal: Not a valid object name HEAD
+2025-10-27 08:08:43.776 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:08:43.814 [info] > git ls-files --stage -- Index.html [452ms]
+2025-10-27 08:08:43.959 [info] > git cat-file -s cca81cb2b35c307f51c4b6c55d8658ab45014fda [131ms]
+2025-10-27 08:09:52.570 [info] > git check-ignore -v -z --stdin [521ms]
+2025-10-27 08:10:17.499 [info] > git ls-files --stage -- Image/Church Logo.jpg [180ms]
+2025-10-27 08:10:17.540 [info] > git ls-files --stage -- Image/Church Logo.jpg [207ms]
+2025-10-27 08:10:17.675 [info] > git cat-file -s 634a107e71bc13e6ef50ddaf879214b109027d1a [161ms]
+2025-10-27 08:10:17.707 [info] > git cat-file -s 634a107e71bc13e6ef50ddaf879214b109027d1a [153ms]
+2025-10-27 08:10:17.856 [info] > git check-ignore -v -z --stdin [155ms]
+2025-10-27 08:10:17.937 [info] > git show --textconv :Image/Church Logo.jpg [135ms]
+2025-10-27 08:10:17.941 [info] > git ls-files --stage -- Image/Church Logo.jpg [126ms]
+2025-10-27 08:10:18.052 [info] > git cat-file -s 634a107e71bc13e6ef50ddaf879214b109027d1a [99ms]
+2025-10-27 08:10:23.624 [info] > git show --textconv :Index.html [702ms]
+2025-10-27 08:10:23.653 [info] > git ls-files --stage -- Index.html [668ms]
+2025-10-27 08:10:23.675 [info] > git show --textconv HEAD:Index.html [710ms]
+2025-10-27 08:10:23.677 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:10:23.678 [info] > git ls-tree -l HEAD -- Index.html [669ms]
+2025-10-27 08:10:23.678 [info] fatal: Not a valid object name HEAD
+2025-10-27 08:10:23.679 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:10:23.785 [info] > git cat-file -s cca81cb2b35c307f51c4b6c55d8658ab45014fda [112ms]
+2025-10-27 08:11:09.903 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:11:10.169 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [266ms]
+2025-10-27 08:11:10.169 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:11:10.174 [info] > git config --get commit.template [289ms]
+2025-10-27 08:11:10.415 [info] > git status -z -uall [226ms]
+2025-10-27 08:11:10.420 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [195ms]
+2025-10-27 08:12:33.415 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:12:33.616 [info] > git config --get commit.template [232ms]
+2025-10-27 08:12:33.663 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [247ms]
+2025-10-27 08:12:33.663 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:12:33.800 [info] > git status -z -uall [129ms]
+2025-10-27 08:12:33.812 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [129ms]
+2025-10-27 08:28:00.602 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:28:01.971 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [1368ms]
+2025-10-27 08:28:01.971 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:28:01.971 [info] > git config --get commit.template [1396ms]
+2025-10-27 08:28:02.525 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [514ms]
+2025-10-27 08:28:02.570 [info] > git status -z -uall [579ms]
+2025-10-27 08:30:16.656 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [423ms]
+2025-10-27 08:30:16.656 [info] fatal: bad revision 'refs/heads/main'
+2025-10-27 08:30:16.658 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-10-27 08:32:39.005 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:32:39.287 [info] > git config --get commit.template [321ms]
+2025-10-27 08:32:39.363 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [359ms]
+2025-10-27 08:32:39.364 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:32:39.560 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [161ms]
+2025-10-27 08:32:39.572 [info] > git status -z -uall [193ms]
+2025-10-27 08:32:52.109 [info] > git ls-tree -l HEAD -- Index.html [475ms]
+2025-10-27 08:32:52.109 [info] fatal: Not a valid object name HEAD
+2025-10-27 08:32:52.110 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:32:52.113 [info] > git show --textconv HEAD:Index.html [735ms]
+2025-10-27 08:32:52.114 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:32:52.122 [info] > git show --textconv :Index.html [775ms]
+2025-10-27 08:32:52.148 [info] > git ls-files --stage -- Index.html [578ms]
+2025-10-27 08:32:52.290 [info] > git cat-file -s cca81cb2b35c307f51c4b6c55d8658ab45014fda [128ms]
+2025-10-27 08:38:35.423 [info] > git add -A -- Index.html [308ms]
+2025-10-27 08:38:35.441 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:38:35.562 [info] > git config --get commit.template [121ms]
+2025-10-27 08:38:35.578 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [124ms]
+2025-10-27 08:38:35.578 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:38:35.707 [info] > git status -z -uall [119ms]
+2025-10-27 08:38:35.720 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [121ms]
+2025-10-27 08:38:36.258 [info] > git check-ignore -v -z --stdin [148ms]
+2025-10-27 08:38:38.544 [info] > git ls-files --stage -- Index.html [1838ms]
+2025-10-27 08:38:39.899 [info] > git add -A -- .vscode/settings.json [1358ms]
+2025-10-27 08:38:39.904 [info] > git cat-file -s ab64c88b684cede1472ae5e696c2721d0b153b6c [1327ms]
+2025-10-27 08:38:40.686 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:38:40.998 [info] > git show --textconv :Index.html [375ms]
+2025-10-27 08:38:40.999 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [314ms]
+2025-10-27 08:38:40.999 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:38:41.001 [info] > git config --get commit.template [337ms]
+2025-10-27 08:38:41.208 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [170ms]
+2025-10-27 08:38:41.212 [info] > git status -z -uall [189ms]
+2025-10-27 08:38:41.250 [info] > git add -A -- .vscode/settings.json [1356ms]
+2025-10-27 08:38:41.274 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:38:41.404 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [130ms]
+2025-10-27 08:38:41.404 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:38:41.803 [info] > git add -A -- .vscode/settings.json [1255ms]
+2025-10-27 08:38:41.829 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:38:41.908 [info] > git config --get commit.template [645ms]
+2025-10-27 08:38:41.947 [info] > git ls-files --stage -- Index.html [249ms]
+2025-10-27 08:38:42.134 [info] > git config --get commit.template [318ms]
+2025-10-27 08:38:42.134 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [305ms]
+2025-10-27 08:38:42.134 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:38:42.212 [info] > git cat-file -s ab64c88b684cede1472ae5e696c2721d0b153b6c [252ms]
+2025-10-27 08:38:42.324 [info] > git status -z -uall [176ms]
+2025-10-27 08:38:42.339 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [179ms]
+2025-10-27 08:38:42.378 [info] > git show --textconv :Index.html [150ms]
+2025-10-27 08:39:03.085 [info] > git -c user.useConfigOnly=true commit --quiet [254ms]
+2025-10-27 08:39:03.086 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-10-27 08:39:03.272 [info] > git config --get-all user.name [159ms]
+2025-10-27 08:39:03.299 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-27 08:39:03.419 [info] > git config --get commit.template [134ms]
+2025-10-27 08:39:03.424 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [127ms]
+2025-10-27 08:39:03.425 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:39:03.565 [info] > git status -z -uall [127ms]
+2025-10-27 08:39:03.569 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [119ms]
+2025-10-27 08:39:08.221 [info] > git ls-files --stage -- Index.html [144ms]
+2025-10-27 08:39:08.655 [info] > git cat-file -s ab64c88b684cede1472ae5e696c2721d0b153b6c [406ms]
+2025-10-27 08:39:08.811 [info] > git show --textconv :Index.html [140ms]
+2025-10-27 08:39:56.625 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [290ms]
+2025-10-27 08:39:56.625 [info] fatal: bad revision 'refs/heads/main'
+2025-10-27 08:39:56.626 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-10-27 08:41:04.825 [info] > git remote add origin https://github.com/LegrandOpijaMwenyewe/Church-Website-Project.git [878ms]
+2025-10-27 08:41:04.981 [info] > git config --get commit.template [144ms]
+2025-10-27 08:41:04.995 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [145ms]
+2025-10-27 08:41:04.995 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:41:05.131 [info] > git status -z -uall [125ms]
+2025-10-27 08:41:05.134 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [118ms]
+2025-10-27 08:41:06.301 [info] > git ls-files --stage -- Index.html [207ms]
+2025-10-27 08:41:06.418 [info] > git cat-file -s ab64c88b684cede1472ae5e696c2721d0b153b6c [107ms]
+2025-10-27 08:41:06.532 [info] > git show --textconv :Index.html [99ms]
+2025-10-27 08:41:07.633 [info] > git push -u origin main [2478ms]
+2025-10-27 08:41:07.633 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/LegrandOpijaMwenyewe/Church-Website-Project.git'
+2025-10-27 08:41:07.773 [info] > git config --get commit.template [124ms]
+2025-10-27 08:41:07.788 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [127ms]
+2025-10-27 08:41:07.788 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:41:07.923 [info] > git status -z -uall [125ms]
+2025-10-27 08:41:07.937 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [128ms]
+2025-10-27 08:41:32.717 [info] > git -c user.useConfigOnly=true commit --quiet [243ms]
+2025-10-27 08:41:32.717 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-10-27 08:41:32.823 [info] > git config --get-all user.name [98ms]
+2025-10-27 08:41:32.958 [info] > git config --get commit.template [122ms]
+2025-10-27 08:41:32.967 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [120ms]
+2025-10-27 08:41:32.967 [warning] [Git][getBranch] No such branch: main
+2025-10-27 08:41:33.255 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [254ms]
+2025-10-27 08:41:33.263 [info] > git status -z -uall [280ms]
+2025-10-27 08:41:41.272 [info] > git ls-files --stage -- Index.html [611ms]
+2025-10-27 08:41:41.489 [info] > git ls-tree -l HEAD -- Index.html [800ms]
+2025-10-27 08:41:41.490 [info] fatal: Not a valid object name HEAD
+2025-10-27 08:41:41.491 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:41:41.547 [info] > git show --textconv :Index.html [982ms]
+2025-10-27 08:41:41.617 [info] > git show --textconv HEAD:Index.html [1029ms]
+2025-10-27 08:41:41.622 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/LENOVO/Desktop/Gweth%20Nyasaye%20Church/Church%20Website%20Project/Index.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CLENOVO%5C%5CDesktop%5C%5CGweth%20Nyasaye%20Church%5C%5CChurch%20Website%20Project%5C%5CIndex.html%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-10-27 08:41:41.771 [info] > git cat-file -s ab64c88b684cede1472ae5e696c2721d0b153b6c [466ms]
